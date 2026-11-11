@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบสรุิติการสมัครเรียน</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Tahoma, sans-serif;
+            background-color: white;
+            padding: 20px;
+        }
+
+        /* กล่องหลัก */
+        .container {
+            max-width: 700px;
+            margin: 15px auto;
+            border: 1px solid #222;
+            padding: 25px 12px 10px;
+            text-align: center;
+        }
+
+        /* หัวข้อ */
+        h2 {
+            color: #55b97d;
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .date {
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* กล่องสถิติ */
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .card {
+            flex: 1;
+            background-color: #f7f8fc;
+            border-radius: 10px;
+            padding: 18px 10px;
+            border-top: 3px solid;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        /* สีของการ์ด */
+        .total {
+            border-color: #72bd58;
+        }
+
+        .vocational {
+            border-color: #438bd2;
+        }
+
+        .high-vocational {
+            border-color: #f2a32c;
+        }
+
+        .card h3 {
+            font-size: 13px;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #3696cf;
+            margin-bottom: 5px;
+        }
+
+        .unit {
+            font-size: 12px;
+            color: #333;
+        }
+
+        /* มือถือ */
+        @media screen and (max-width: 600px) {
+            .stats {
+                flex-direction: column;
+            }
+
+            .container {
+                padding: 20px 12px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>ระบบสรุปสถิติการสมัครเรียน พิมลพรรณ</h2>
+
+        <p class="date">
+            ข้อมูลอัปเดตล่าสุด: 17-12-26
+        </p>
+
+        <div class="stats">
+
+            <!-- จำนวนผู้สมัครทั้งหมด -->
+            <div class="card total">
+                <h3>จำนวนผู้สมัครทั้งหมด</h3>
+                <div class="number" id="total">29</div>
+                <p class="unit">คน</p>
+            </div>
+
+            <!-- ระดับ ปวช. -->
+            <div class="card vocational">
+                <h3>ระดับ ปวช.</h3>
+                <div class="number" id="vocational">18</div>
+                <p class="unit">คน</p>
+            </div>
+
+            <!-- ระดับ ปวส. -->
+            <div class="card high-vocational">
+                <h3>ระดับ ปวส.</h3>
+                <div class="number" id="highVocational">8</div>
+                <p class="unit">คน</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script>
+        // ข้อมูลสถิติการสมัครเรียน
+        const total = 29;
+        const vocational = 18;
+        const highVocational = 8;
+
+        // แสดงข้อมูลบนหน้าเว็บไซต์
+        document.getElementById("total").innerText = total;
+        document.getElementById("vocational").innerText = vocational;
+        document.getElementById("highVocational").innerText = highVocational;
+    </script>
+
+</body>
+</html>
