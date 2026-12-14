@@ -156,7 +156,7 @@ $students = $stmt->fetchAll(PDO::FETCH_ASSOC);
 <body>
 <main class="panel">
     <div class="toolbar">
-        <h2>รายชื่อผู้สมัครเรียนล่าสุด</h2>
+        <h2>รายชื่อผู้สมัครเรียนล่าสุดดดด</h2>
 
         <form method="get" action="index.php" class="search">
             <label for="field">ค้นหาด้วย</label>
