@@ -1,40 +1,42 @@
-
+<?php
+$page = $_GET['page'] ?? 'home';
+?>
 <!DOCTYPE html>
 <html lang="th">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ระบบรับสมัครนักเรียนออนไลน์น์</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ระบบรับสมัครนักเรียนออนไลน์</title>
 
     <style>
-        /* กำหนดค่าพื้นฐาน */
         * {
-            margin: 0;
-            padding: 0;
             box-sizing: border-box;
         }
 
         body {
+            margin: 0;
             font-family: Tahoma, sans-serif;
-            background-color: #ffffff;
+            background: #fff;
+            color: #18334d;
         }
 
-        /* ส่วนหัวเว็บไซต์ */
+        /* หัวเว็บสีน้ำเงินตามภาพ */
         .header {
-            background-color: #073568;
+            background: #06345c;
             color: white;
             text-align: center;
-            padding: 25px 10px;
-            height: 120px;
+            padding: 22px 15px 16px;
         }
 
         .header h1 {
-            font-size: 24px;
-            margin-bottom: 10px;
+            margin: 0 0 8px;
+            font-size: 20px;
+            font-weight: bold;
         }
 
         .header p {
-            font-size: 14px;
+            margin: 0;
+            font-size: 12px;
         }
 
         /* แถบเมนู */
@@ -42,54 +44,49 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            gap: 30px;
-            padding: 12px;
-            background-color: white;
+            flex-wrap: wrap;
+            gap: 18px;
+            padding: 8px 12px;
+            background: #f8f8f8;
         }
 
-        /* ปุ่มเมนู */
         .navbar a {
+            color: #06345c;
             text-decoration: none;
-            color: #123456;
-            font-size: 14px;
+            font-size: 12px;
             font-weight: bold;
         }
 
         .navbar a:hover {
-            color: #007bff;
+            color: #087fc1;
+            text-decoration: underline;
         }
 
-        /* รองรับโทรศัพท์ */
-        @media screen and (max-width: 600px) {
-            .header h1 {
-                font-size: 20px;
-            }
-
-            .navbar {
-                gap: 15px;
-            }
-
-            .navbar a {
-                font-size: 12px;
-            }
+        .content {
+            max-width: 1100px;
+            margin: 25px auto;
+            padding: 0 16px;
+            text-align: center;
         }
     </style>
 </head>
-
 <body>
 
-    <!-- ส่วนหัวเว็บไซต์ -->
     <header class="header">
         <h1>ระบบรับสมัครนักเรียนออนไลน์</h1>
         <p>วิทยาลัยอาชีวศึกษาสิงห์บุรี</p>
     </header>
 
-    <!-- เมนูเว็บไซต์ -->
     <nav class="navbar">
-        <a href="#">สมัครเรียน</a>
-        <a href="#">รายชื่อผู้สมัคร</a>
-        <a href="#">สรุปผลล</a>
+        <a href="add.php">สมัครเรียน</a>
+        <a href="index.php">รายชื่อผู้สมัคร</a>
+        <a href="summary.php">สรุปผล</a>
     </nav>
+
+    <main class="content">
+        <h2>ยินดีต้อนรับสู่ระบบรับสมัครนักเรียนออนไลน์</h2>
+        <p>กรุณาเลือกเมนูด้านบนเพื่อใช้งาน</p>
+    </main>
 
 </body>
 </html>
