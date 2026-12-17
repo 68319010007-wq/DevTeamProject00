@@ -107,7 +107,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <label>ระดับชั้น
             <select name="std_level" required>
-                <option value="">-- เลือกระดับชั้น --</option>
+                <option value="">-- เลือกระดับชั้นน --</option>
                 <?php foreach (['ปวช.', 'ปวส.'] as $v): ?>
                     <option <?= $data['std_level'] === $v ? 'selected' : '' ?>><?= e($v) ?></option>
                 <?php endforeach; ?>

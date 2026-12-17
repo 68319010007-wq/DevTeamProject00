@@ -132,7 +132,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                    value="<?= e($data['std_major']) ?>" required>
         </label>
 
-        <button type="submit">บันทึกการแก้ไข</button>
+        <button type="submit">บันทึกการแก้ไขข</button>
         <a class="back" href="index.php">กลับ</a>
     </form>
 </main>

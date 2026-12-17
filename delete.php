@@ -59,7 +59,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <main>
     <h2>ยืนยันการลบ</h2>
     <p>ต้องการลบผู้สมัคร <strong><?= e($student['std_fullname']) ?></strong> หรือไม่?</p>
-    <p>เมื่อลบแล้วจะไม่สามารถกู้คืนจากหน้านี้ได้</p>
+    <p>เมื่อลบแล้วจะไม่สามารถกู้คืนจากหน้าานี้ได้</p>
 
     <form method="post" action="delete.php?id=<?= (int)$id ?>">
         <input type="hidden" name="csrf" value="<?= e($_SESSION['csrf']) ?>">
