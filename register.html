@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ฟอร์มสมัครเข้าเรียน</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Tahoma, sans-serif;
+            background-color: #ffffff;
+            padding: 20px;
+        }
+
+        /* กล่องฟอร์ม */
+        .container {
+            max-width: 630px;
+            margin: 10px auto;
+            border: 1px solid #222;
+            padding: 15px 45px 12px;
+        }
+
+        /* หัวข้อ */
+        h2 {
+            text-align: center;
+            font-size: 20px;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        /* กลุ่มข้อมูล */
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            font-size: 14px;
+            color: #333;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            max-width: 300px;
+            height: 34px;
+            padding: 6px 10px;
+            border: 1px solid #ddd;
+            border-radius: 7px;
+            background-color: #f8f8f8;
+            font-family: Tahoma, sans-serif;
+            font-size: 13px;
+        }
+
+        /* จัดชื่อและคำนำหน้าให้อยู่แถวเดียวกัน */
+        .row {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+        }
+
+        .row .form-group {
+            flex: 1;
+        }
+
+        .row input, .row select {
+            width: 100%;
+        }
+
+        /* ปุ่มบันทึก */
+        button {
+            width: 100%;
+            height: 38px;
+            background-color: #2986b9;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            font-family: Tahoma, sans-serif;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 5px;
+        }
+
+        button:hover {
+            background-color: #176c9d;
+        }
+
+        /* หน้าจอโทรศัพท์ */
+        @media screen and (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .row {
+                gap: 12px;
+            }
+
+            h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>ฟอร์มสมัครเข้าเรียน</h2>
+
+        <form id="registerForm">
+
+            <!-- เลขประจำตัวประชาชน -->
+            <div class="form-group">
+                <label>เลขประจำตัวประชาชน (13 หลัก)</label>
+                <input
+                    type="text"
+                    id="idCard"
+                    placeholder="X-XXXX-XXXXX-XX-X"
+                    maxlength="13"
+                    required
+                >
+            </div>
+
+            <!-- คำนำหน้าและชื่อ-นามสกุล -->
+            <div class="row">
+
+                <div class="form-group">
+                    <label>คำนำหน้า</label>
+                    <select id="prefix" required>
+                        <option value="">เลือก</option>
+                        <option>นาย</option>
+                        <option>นาง</option>
+                        <option>นางสาว</option>
+                        <option>เด็กชาย</option>
+                        <option>เด็กหญิง</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>ชื่อ-นามสกุล</label>
+                    <input
+                        type="text"
+                        id="fullname"
+                        placeholder="กรุณาระบุชื่อ-สกุล"
+                        required
+                    >
+                </div>
+
+            </div>
+
+            <!-- ระดับการศึกษา -->
+            <div class="form-group">
+                <label>ระดับการศึกษาที่ต้องการสมัคร</label>
+                <select id="education" required>
+                    <option value="">--กรุณาเลือกระดับการศึกษา--</option>
+                    <option>ประกาศนียบัตรวิชาชีพ (ปวช.)</option>
+                    <option>ประกาศนียบัตรวิชาชีพชั้นสูง (ปวส.)</option>
+                </select>
+            </div>
+
+            <!-- สาขาวิชา -->
+            <div class="form-group">
+                <label>สาขาวิชาที่สมัคร</label>
+                <select id="branch" required>
+                    <option value="">-- กรุณาเลือกสาขาวิชา --</option>
+                    <option>สาขาการบัญชี</option>
+                    <option>สาขาการตลาด</option>
+                    <option>สาขาเทคโนโลยีสารสนเทศ</option>
+                    <option>สาขาเทคโนโลยีธุรกิจดิจิทัล</option>
+                    <option>สาขาการโรงแรม</option>
+                </select>
+            </div>
+
+            <!-- วันที่สมัคร -->
+            <div class="form-group">
+                <label>วันที่สมัคร</label>
+                <input
+                    type="datetime-local"
+                    id="date"
+                    value="2026-12-17T07:58"
+                    required
+                >
+            </div>
+
+            <!-- ปุ่มบันทึก -->
+            <button type="submit">
+                บันทึกข้อมูลการสมัคร
+            </button>
+
+        </form>
+
+    </div>
+
+    <script>
+        document.getElementById("registerForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const idCard = document.getElementById("idCard").value;
+
+            if (!/^[0-9]{13}$/.test(idCard)) {
+                alert("กรุณากรอกเลขประจำตัวประชาชน 13 หลัก");
+                return;
+            }
+
+            alert("บันทึกข้อมูลการสมัครเรียบร้อยแล้ว!");
+        });
+    </script>
+
+</body>
+</html>
+
