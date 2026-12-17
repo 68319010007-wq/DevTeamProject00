@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบรับสมัครนักเรียนออนไลน์น์</title>
+
+    <style>
+        /* กำหนดค่าพื้นฐาน */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Tahoma, sans-serif;
+            background-color: #ffffff;
+        }
+
+        /* ส่วนหัวเว็บไซต์ */
+        .header {
+            background-color: #073568;
+            color: white;
+            text-align: center;
+            padding: 25px 10px;
+            height: 120px;
+        }
+
+        .header h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 14px;
+        }
+
+        /* แถบเมนู */
+        .navbar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            padding: 12px;
+            background-color: white;
+        }
+
+        /* ปุ่มเมนู */
+        .navbar a {
+            text-decoration: none;
+            color: #123456;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .navbar a:hover {
+            color: #007bff;
+        }
+
+        /* รองรับโทรศัพท์ */
+        @media screen and (max-width: 600px) {
+            .header h1 {
+                font-size: 20px;
+            }
+
+            .navbar {
+                gap: 15px;
+            }
+
+            .navbar a {
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ส่วนหัวเว็บไซต์ -->
+    <header class="header">
+        <h1>ระบบรับสมัครนักเรียนออนไลน์</h1>
+        <p>วิทยาลัยอาชีวศึกษาสิงห์บุรี</p>
+    </header>
+
+    <!-- เมนูเว็บไซต์ -->
+    <nav class="navbar">
+        <a href="#">สมัครเรียน</a>
+        <a href="#">รายชื่อผู้สมัคร</a>
+        <a href="#">สรุปผลล</a>
+    </nav>
+
+</body>
+</html>
